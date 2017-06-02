@@ -1,6 +1,7 @@
 - [ ] update lines of code in podspec summary
 - [ ] update lines of code on GitHub description
 - [ ] update lines of code in README
+- [ ] update Swift Package Manager instructions in README if major version has changed
 - [ ] update version number in Xcode project
 - [ ] update version number in podspec
 - [ ] tag release
