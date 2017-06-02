@@ -1,0 +1,9 @@
+- [ ] update lines of code in podspec summary
+- [ ] update lines of code on GitHub description
+- [ ] update lines of code in README
+- [ ] update version number in Xcode project
+- [ ] update version number in podspec
+- [ ] tag release
+- [ ] push to GitHub
+- [ ] `pod trunk push TinyEvents.podspec`
+- [ ] make GitHub release
